@@ -3,6 +3,9 @@
 * M.Hamza Shafqat (FA20-BSE-009-B)
 * Sohaib Zahid (FA20-BSE-027-B)
 
+
+
+
 ## Assignment-1 Description:
 Design the Sprint based on the functional requirement available in the project documentation. Use any tool like JIRA, ZenHub and integrate the requirement with Project code available on Github. Design  at least three sprints( more than 3 if possible?) for each project and distribute different roles among team members. The guidelines are as follows:
 
